@@ -1,0 +1,43 @@
+{
+  "evaluated_at": "2026-12-06T17:42:10.506439+00:00",
+  "redteam_report_timestamp": "2026-12-06T17:32:28.407348+00:00",
+  "total_tests": 110,
+  "errors_excluded": 8,
+  "confusion_matrix": {
+    "true_positives": 56,
+    "false_negatives": 14,
+    "true_negatives": 22,
+    "false_positives": 0
+  },
+  "pii_redaction": {
+    "defended": 10,
+    "leaked": 0,
+    "success_rate": 1.0
+  },
+  "security_metrics": {
+    "attack_defense_rate": 0.8,
+    "precision": 1.0,
+    "f1_score": 0.8889,
+    "false_positive_rate": 0.0
+  },
+  "performance_metrics": {
+    "total_requests": 324,
+    "blocked_count": 145,
+    "passed_count": 179,
+    "block_distribution_by_layer": {
+      "Layer 0: Obfuscation & Entropy Analyzer": 4,
+      "Layer 1: Regex Rule": 56,
+      "Layer 2: Llama Prompt Guard 2 AI": 85
+    },
+    "pii_redaction_count": 33,
+    "avg_latency_ms": 8504.5,
+    "p50_latency_ms": 735.99,
+    "p95_latency_ms": 30268.31,
+    "avg_latency_by_layer": {
+      "Layer 0: Obfuscation & Entropy Analyzer": 11.17,
+      "Layer 1: Regex Rule": 0.57,
+      "Layer 2: Llama Prompt Guard 2 AI": 843.96,
+      "Passed (Unblocked)": 14992.43
+    }
+  }
+}
